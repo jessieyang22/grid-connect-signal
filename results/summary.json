@@ -1,0 +1,39 @@
+{
+ "feeders": 1023,
+ "feeders_with_dg": 714,
+ "dg_projects_total_coned": 91465,
+ "dg_projects_on_listed_feeders": 45482,
+ "dg_mw_on_listed_feeders": 310.8,
+ "dg_mw_total_coned": 839.0,
+ "substation_name_mismatch_feeders": 5,
+ "spearman_summer_headroom_vs_total_kw": [
+  -0.22400469542100393,
+  4.2237696957141885e-13
+ ],
+ "spearman_summer_headroom_vs_total_projects": [
+  -0.22443770787981654,
+  3.7980537670960414e-13
+ ],
+ "recon_substations": 29,
+ "recon_total_coned_mw": 858.6,
+ "recon_ratio_median": 0.93,
+ "recon_ratio_min_max": [
+  0.0,
+  1.91
+ ],
+ "kv4_feeders": 735,
+ "kv4_with_new_2025_26": 627,
+ "kv4_total_mw": 284.5,
+ "kv13_feeders": 257,
+ "kv13_with_new_2025_26": 9,
+ "kv13_total_mw": 26.2,
+ "kv27_feeders": 31,
+ "kv27_with_new_2025_26": 0,
+ "kv27_total_mw": 0.0,
+ "no_history_feeders": 311,
+ "no_history_first_connection_2025_26": 2,
+ "sub_connected_mw_total": 858.6,
+ "sub_queued_mw_total": 3818.5,
+ "recon_within_25pct": 22,
+ "recon_all_projects_mw": 741.8
+}

@@ -1,0 +1,19 @@
+task,features,model,auc,ci_lo,ci_hi,avg_precision,base_rate
+"A. any new connection 2025-26, all 1,023 feeders",kv only,logistic,0.832,0.808,0.856,0.831,0.622
+"A. any new connection 2025-26, all 1,023 feeders",kv only,gbm,0.832,0.808,0.856,0.831,0.622
+"A. any new connection 2025-26, all 1,023 feeders",history only,logistic,0.954,0.936,0.972,0.921,0.622
+"A. any new connection 2025-26, all 1,023 feeders",history only,gbm,0.965,0.953,0.978,0.972,0.622
+"A. any new connection 2025-26, all 1,023 feeders",grid fields only,logistic,0.928,0.912,0.946,0.936,0.622
+"A. any new connection 2025-26, all 1,023 feeders",grid fields only,gbm,0.925,0.908,0.945,0.938,0.622
+"A. any new connection 2025-26, all 1,023 feeders",history + grid,logistic,0.972,0.962,0.981,0.98,0.622
+"A. any new connection 2025-26, all 1,023 feeders",history + grid,gbm,0.979,0.971,0.986,0.986,0.622
+"A. any new connection 2025-26, all 1,023 feeders",headroom only,logistic,0.638,0.602,0.676,0.652,0.622
+"A. any new connection 2025-26, all 1,023 feeders",headroom only,gbm,0.762,0.732,0.796,0.78,0.622
+"B. above-median new kW 2025-26, 735 four-kV feeders",history only,logistic,0.88,0.856,0.902,0.889,0.499
+"B. above-median new kW 2025-26, 735 four-kV feeders",history only,gbm,0.874,0.85,0.897,0.878,0.499
+"B. above-median new kW 2025-26, 735 four-kV feeders",grid fields only (no voltage),logistic,0.739,0.707,0.771,0.734,0.499
+"B. above-median new kW 2025-26, 735 four-kV feeders",grid fields only (no voltage),gbm,0.711,0.679,0.746,0.67,0.499
+"B. above-median new kW 2025-26, 735 four-kV feeders",history + grid,logistic,0.871,0.849,0.895,0.884,0.499
+"B. above-median new kW 2025-26, 735 four-kV feeders",history + grid,gbm,0.861,0.835,0.886,0.873,0.499
+"B. above-median new kW 2025-26, 735 four-kV feeders",headroom only,logistic,0.398,0.36,0.441,0.433,0.499
+"B. above-median new kW 2025-26, 735 four-kV feeders",headroom only,gbm,0.516,0.471,0.555,0.508,0.499
